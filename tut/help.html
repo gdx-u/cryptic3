@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cryptic Crossword Tutorial</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <main>
+        <section id="define">
+            <h2>Definitions</h2>
+            <p>Some key words which will be used throughout this page which are absolutely necessary to know:</p>
+            <ul>
+                <li>Definition</li>
+                <ul><li>
+                        <p>Every cryptic crossword clue (except one type, covered below) will have exactly one <i>definition</i> at the start or the end of the clue. This is either a single word or short phrase which is a synonym of the correct answer. For example, in the following crossword clue:</p>
+                        <div class="cwc cw" data-clue="Refine ad-libs with energy (7)">IMPROVE</div>
+                        <p><i>Refine</i> is the definition, because improve can mean to refine. The rest of the clue might not make much sense now, but it will (hopefully) by the end of this page.</p>  
+                </li></ul>
+
+                <li>Indicator</li>
+                <ul><li>
+                    <p>Most cryptic crossword clues (except a few types, again covered below) will have at least one indicator. Indicators are the bones of a cryptic clue. Clues are not based off of general knowledge, like normal crossword clues, but off of <i>wordplay</i>. Each indicator references <i>fodder</i>, as explained below. Here is a (non-exhaustive) list of some types of indicators:</p>
+                    <ul>
+                        <li>Anagram indicators (i.e. "messy", "broken", "ruined", etc.): These indicators tell you to anagram (move around the letters) of the fodder.</li>
+                        <li>Reversal indicators (i.e. "backwards", "flipped"): These indicators tell you to reverse the letters of the fodder.</li>
+                        <li>Letter removal indicators (i.e. "headless", "heartless", "endless"): These indicators tell you to take one or more letters from the fodder.</li>
+                    </ul>
+                </li></ul>
+
+                <li>Fodder</li>
+                <ul><li>
+                    <p>Fodder is the text which the indicator is applied to. This will always be either directly in front or directly behind the indicator.</p>
+                </li></ul>
+            </ul>
+        </section>
+
+        <br><br><br>
+
+        <section id="types">
+            <h2>Types of cryptic crossword clues</h2>
+            <p>Cryptic crossword clues come in many shapes and sizes, but they can be broadly categorized into 3 categories:</p>
+            <ul>
+                <li>"Basic" clues</li>
+                <ul><li>
+                    <p>These clues are typically the easiest to solve. They have a definition, and one or more indicators which lead you directly to the answer. For example:</p>
+                    <ul>
+                        <li><div class="cwc cw" data-clue="Ring has odd embellishment (7)">GARNISH</div></li>
+                        <li><div class="cwc cw" data-clue="Get in a mess having a meal (6)">EATING</div></li>
+                    </ul>
+                </li></ul>
+
+                <li>Charades</li>
+                <ul><li>
+                    <p>Charade clues are clues which break the solution down into parts and give you hints for each of those parts independently. These clues have <em>NO INDICATORS</em>. For example:</p>
+                    <ul>
+                        <li><div class="cwc cw" data-clue="Nay, crazy wanderer! (5)">NOMAD</div></li>
+                        <li><div class="cwc cw" data-clue="Lithium atop wildcat (4)">LION</div></li>
+                    </ul>
+                </li></ul>
+
+                <li>Double definitions</li>
+                <ul><li>
+                    <p>Double definitions are clues with <em>NO INDICATORS</em>. They have two definitions for the word, both of which can be slightly more of a stretch than usual. These are usually indicated with a "?" at the end of the clue. For example:</p>
+                    <ul>
+                        <li><div class="cwc cw" data-clue="Present flower? (7)">CURRENT</div></li>
+                        <li><div class="cwc cw" data-clue="Split stick? (6)">CLEAVE</div></li>
+                    </ul>
+                </li></ul>
+            </ul>
+        </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
